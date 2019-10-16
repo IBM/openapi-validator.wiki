@@ -5,8 +5,9 @@
 | Rule          | Description | spectral |
 | ---------------------------- | ----------------------------------------------------------------------------------- | -------- |
 | unused_tag                   | Flag a tag that is in operations and not listed in `tags` on the top level.         | Community |
-| no_operation_id              | Flag any operations that do not have an `operationId` field.                        | |
+| no_operation_id              | Flag any operations that do not have an `operationId` field.                        | oas:operation-operationId |
 | operation_id_case_convention | Flag any `operationId` that does not follow a given case convention.                |  |
+| static | Every operation must have a unique operationId | oas:operation-operationId-unique |
 | no_summary                   | Flag any operations that do not have a `summary` field.                             | |
 | no_array_responses           | Flag any operations with a top-level array response.                                | |
 | parameter_order              | Flag any operations with optional parameters before a required param.               | |
