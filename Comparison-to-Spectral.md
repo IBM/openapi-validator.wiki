@@ -18,7 +18,7 @@
 | Rule                        | Description                                                              | Spectral   |
 | --------------------------- | ------------------------------------------------------------------------ | ------ |
 | required_param_has_default  | Flag any required parameter that specifies a default value.              | |
-| no_parameter_description    | Flag any parameter that does not contain a `description` field.          | |
+| no_parameter_description    | Flag any parameter that does not contain a `description` field.          | oas3-parameter-description |
 | param_name_case_convention  | Flag any parameter with a `name` field that does not follow a given case convention. | |
 | invalid_type_format_pair    | Flag any parameter that does not follow the [data type/format rules.][2] | |
 | content_type_parameter      | [Flag any parameter that explicitly defines a `Content-Type`. That should be defined by the `consumes` field.][2] | |
@@ -48,7 +48,7 @@
 | --------------------------- | ----------------------------------------------------------------------------- | -------- |
 | invalid_type_format_pair    | Flag any schema that does not follow the [data type/format rules.][2]         |   |
 | snake_case_only             | Flag any property with a `name` that is not lower snake case.                 |   |
-| no_schema_description       | Flag any schema without a `description` field.                                |   |
+| no_schema_description       | Flag any schema without a `description` field.                                |  oas3:model_description |
 | no_property_description     | Flag any schema that contains a 'property' without a `description` field.     | shared   |
 | description_mentions_json   | Flag any schema with a 'property' description that mentions the word 'JSON'.  |   |
 | array_of_arrays             | Flag any schema with a 'property' of type `array` with items of type `array`. |   |
