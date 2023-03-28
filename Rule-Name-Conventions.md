@@ -1,4 +1,4 @@
-If adding a new rule to the validator, use these conventions to determine the most
+If adding a new rule to the validator, use these conventions to determine the most appropriate name for the rule.
 
 ## Conventions
 - All rule names MUST be prefixed with `ibm-`
