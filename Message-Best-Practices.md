@@ -24,3 +24,6 @@ Guidelines:
    - `The offset parameter must be of type integer and optional`
    - `minimum cannot be greater than maximum`
 
+5. Within a message, http methods should be displayed in upper-case.  
+   Examples:
+   - `DELETE operations should not contain a requestBody`
