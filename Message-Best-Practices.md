@@ -19,10 +19,10 @@ Guidelines:
      - `Properties with the same name have inconsistent types: ${propertyName}.`
 
 4. When using a specific proper name within a message (such as a property name),
-   there's no need to quote it.  
+   it should be quoted with single quotes.  
    Examples:
-   - `The offset parameter must be of type integer and optional`
-   - `minimum cannot be greater than maximum`
+   - `The 'offset' parameter must be of type integer and optional`
+   - `'minimum' cannot be greater than 'maximum'`
 
 5. Within a message, http methods should be displayed in upper-case.  
    Examples:
