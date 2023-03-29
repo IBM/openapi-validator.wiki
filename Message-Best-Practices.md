@@ -19,13 +19,10 @@ Guidelines:
      - `Properties with the same name have inconsistent types: id`
 
 4. When using a proper name within a message (such as a property name or schema name),
-   it should be quoted with single quotes.  
+it should be quoted with single quotes. An exception to this is that when a property name appears at the end of a message after the ':' separator, no need for quoting.  
    Examples:
    - `The 'offset' parameter must be of type integer and optional`
    - `'minimum' cannot be greater than 'maximum'`  
-   An exception to this is that when a property name appears at the end of a message after the ':' separator,
-   no need for quoting.  
-   Example:
    - `Discriminator property must be defined in the schema: resource_type`
 
 5. Within a message, http methods should be displayed in upper-case.  
