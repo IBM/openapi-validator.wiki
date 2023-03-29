@@ -23,6 +23,7 @@ Guidelines:
    Examples:
    - `The 'offset' parameter must be of type integer and optional`
    - `'minimum' cannot be greater than 'maximum'`
+   When a property name appears at the end of a message after a ':', no need for quoting.
 
 5. Within a message, http methods should be displayed in upper-case.  
    Examples:
